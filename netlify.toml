@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  environment = { SECRETS_SCAN_OMIT_KEYS = "VITE_Bolt_Database_URL,VITE_Bolt_Database_ANON_KEY" }
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
